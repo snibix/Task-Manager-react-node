@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nom": "Dupont",
+    "email": "dupont@email.com",
+    "age": 25,
+    "mot de passe": "admin12345"
+  },
+  {
+    "id": 2,
+    "nom": "Martin",
+    "email": "admin@admin.fr",
+    "age": 30,
+    "mot de passe": "azerty"
+  }
+]
